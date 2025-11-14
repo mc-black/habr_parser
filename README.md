@@ -6,4 +6,4 @@ How to use:
 
     python main.py
 
-Project page: [solvit.space/projects/habr_parser](solvit.space/projects/habr_parser)
+Project page: [https://solvit.space/projects/habr_parser](https://solvit.space/projects/habr_parser)
